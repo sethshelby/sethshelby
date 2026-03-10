@@ -8,7 +8,7 @@
 
 <!-- 🔗 Update these links with your own social media and contact information -->
 <p align="center">
-  <a href="[https://linkedin.com/in/your-profile-url](https://www.linkedin.com/in/piseththou/)"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
+  <a href="https://www.linkedin.com/in/piseththou/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
   <a href="mailto:lonnthoupiseth@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
 </p>
 
@@ -20,12 +20,12 @@ My focus is on building dashboards that get used, automating repetitive tasks to
 When I'm not working with data, I enjoy reading a blogs about new technology, read some books, play football, and hiking. I love the "aha!" moment when data reveals something new and useful.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://sethshelby.github.io/)
+<!--### [🏆 Check Out My Full Portfolio Website](https://sethshelby.github.io/)-->
       
 ## 🔭 What I'm Currently Working On 
 
 - **Project A:** Analyzing key metrics of the AFCON 2025-2026 Tournament, such as goals distributed, team attacking effiency, etc. (Completed)
-- **Project B** Building a modern data warehouse with SQL Server, including ETL processes, data modeling, and analytics. (Ongoing)
+- **Project B:** Building a modern data warehouse with SQL Server, including ETL processes, data modeling, and analytics. (Ongoing)
 <!-- - **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.] -->
 <!-- - **Content Creation:** [e.g., Developing new tutorials on data visualization for my YouTube channel.] -->
 

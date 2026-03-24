@@ -26,6 +26,7 @@ When I'm not working with data, I enjoy reading a blogs about new technology, re
 
 - **Project A:** Analyzing key metrics of the AFCON 2025-2026 Tournament, such as goals distributed, team attacking effiency, etc. (Completed)
 - **Project B:** Building a modern data warehouse with SQL Server, including ETL processes, data modeling, and analytics. (Ongoing)
+- **Project C:** E-commerce Data Cleaning & Exploratory Analysis| EDA (Completed)
 <!-- - **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.] -->
 <!-- - **Content Creation:** [e.g., Developing new tutorials on data visualization for my YouTube channel.] -->
 
